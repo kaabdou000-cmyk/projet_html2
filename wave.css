@@ -1,0 +1,111 @@
+.tel{
+    border: 5px solid black;
+    width: 300px;
+    height: 530px;
+    margin-left: 40%;
+    background-color: white;
+    margin-left: 35%;
+    border-radius: 6%;
+    margin-top: 50px;
+}
+.bleu{
+    border: 2px solid blue;
+    height: 30%;
+    background-color: rgb(43, 85, 236);
+    border-radius:6px ;
+   
+}
+.c{
+     display: flex;
+    justify-content: space-between;
+}
+.d{
+    color: white;
+}
+.g{
+    color: white;
+    gap: 2px;
+}
+ .fa-gear{
+    color: white;
+    margin-top: 5px;
+}
+.P{
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+ img{
+    width: 200px;
+    margin-left: 50px;
+    border-radius: 6px;
+    margin-top: 10px;
+    margin-bottom: 100px;
+    margin-right: 10px;
+}
+.G1{
+    margin-top: 50px;
+    display: flex;
+    gap: 3px;
+    justify-content: space-around;
+}
+.fa-user{
+    margin-left: 22px;
+    color: blue;
+}
+.fa-basket-shopping{
+    margin-left: 22px;
+    color: orange;
+}
+.fa-mobile-screen{
+    margin-left: 15px;
+    color: aqua;
+}
+.fa-building-columns{
+    margin-left: 15px;
+    color: rgb(228, 14, 14);
+}
+.G2{
+    margin-top: 50px;
+   display: flex;
+    gap: 5px;
+    justify-content: space-around;
+    margin-top: 20px;
+    margin-left: 7px;
+}
+.fa-credit-card{
+    margin-left: 10px;
+    color: blueviolet;
+}
+.fa-gift{
+    margin-left: 20px;
+    color: rgb(33, 235, 33);
+}
+.fa-vault{
+    margin-left: 11px;
+    color: rgb(240, 15, 52);
+}
+.fa-bus{
+    margin-left: 20px;
+    color: rgb(252, 129, 80);
+}
+.two{
+    border: 5px solid white;
+    padding-bottom: 10px;
+    border-radius: 6px 6px 0 0 ;
+}
+.space{
+    background-color: rgb(201, 199, 199);
+    height: 5px;
+}
+.o{
+    display: flex;
+    justify-content: space-between;
+}
+p{
+    color: blue;
+}
+.o p b{
+    font-size: 5px;
+    color: azure;
+}
